@@ -1,0 +1,13 @@
+
+Job Role: Python Developer
+
+We are looking for a Python Developer
+with knowledge of Python programming,
+Machine Learning, Data Analysis, SQL,
+Pandas, NumPy and Natural Language
+Processing.
+
+The candidate should also have knowledge
+of HTML, CSS and JavaScript.
+
+Knowledge of NLP and Word2Vec is preferred.

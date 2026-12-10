@@ -1,0 +1,7 @@
+﻿Rank,Candidate Name,Email,Skills,Word2Vec Score,TF-IDF Score,Skill Match,Final Score
+1,Aarav Sharma,aarav.sharma@example.com,"Python, Java, SQL, Pandas, NumPy, HTML, CSS, JavaScript, Communication",100.0,33.93,47.37,52.52
+2,Ishita Roy,ishita.roy@example.com,"Python, Machine Learning, Data Analysis, SQL, Pandas, NumPy, Excel",99.99,34.38,36.84,48.49
+3,Rohan Verma,rohan.verma@example.com,"Java, C, C++, SQL, HTML, CSS",99.99,23.38,31.58,41.98
+4,Sneha Gupta,sneha.gupta@example.com,"Java, HTML, CSS, JavaScript, React, Node.js, Communication",99.99,16.36,36.84,41.28
+5,Nisha Verma,nisha.verma@example.com,"Python, SQL",99.98,14.42,10.53,29.97
+6,Java Training,Not Found,"Java, C",99.94,2.09,10.53,25.03
